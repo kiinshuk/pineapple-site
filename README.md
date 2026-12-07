@@ -29,6 +29,9 @@ server:
 Each placeholder tile in `index.html` points at `assets/screen/*.png`. Replace the fake-art
 blocks with real screenshots (1080×2340) when captured. Keep sizing 240×430 to preserve layout.
 
+See the [UI/CSS issue backlog](https://github.com/kiinshuk/pineapple-site/issues?q=is%3Aissue+is%3Aopen+label%3A%22ui%2Fux%22+label%3Acss)
+for related screenshot gallery improvements.
+
 ## Brand
 
 - `--bg` PineBackground `#0B0B0D`

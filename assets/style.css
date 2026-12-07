@@ -116,7 +116,7 @@ nav menu a:hover, nav menu a[aria-current="page"] { background:var(--canvas, #7a
 .section h2 { font-size:1.6rem; letter-spacing:-.02em; margin:0 0 .35rem; color:#21242e; font-family:var(--font-display); text-transform:uppercase; }
 .section p.lede { color:#3d4f97; margin:0 0 1.5rem; max-width:640px; font-size:.95rem; }
 
-.shots-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; margin:1.2rem 0 2rem; }
+.shots-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--gutter); margin:1.2rem 0 2rem; }
 .shot {
   background:#7a8aba; border:2px solid #3d4f97; border-radius:var(--radius-md); min-height:380px; padding:.8rem; overflow:hidden; position:relative; color:#21242e;
   display:flex; flex-direction:column; transition: transform .18s ease, box-shadow .18s ease; backdrop-filter: blur(0);
@@ -187,7 +187,6 @@ footer a:hover { color:#e60012; }
 .gh-card { display:grid; grid-template-columns: auto 1fr; gap:.5rem; background:#7a8aba; border:1px solid #5a5f8c; border-radius:var(--radius-md); padding:.75rem; }
 .gh-card .ico { width:30px; height:30px; background:#21242e; color:#e48600; border:1px solid #5a5f8c; border-radius:var(--radius-xs); display:flex; align-items:center; justify-content:center; font-weight:900; }
 
-.shots-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; margin:1.2rem 0 2rem; }
 .shot { background:#7a8aba; border:2px solid #5a5f8c; border-radius:var(--radius-md); min-height:380px; padding:.8rem; overflow:hidden; position:relative; display:flex; flex-direction:column; box-shadow: inset 0 2px 0 rgba(255,255,255,.35), inset 0 -4px 0 rgba(0,0,0,.12), 0 8px 20px -10px rgba(0,0,0,.35); }
 .shot:hover { transform:translateY(-2px); box-shadow: inset 0 2px 0 rgba(255,255,255,.35), inset 0 -4px 0 rgba(0,0,0,.12), 0 12px 24px -8px rgba(0,0,0,.45); }
 .shot-img { width:100%; height:auto; border-radius:var(--radius-sm); border:2px solid #21242e; }
@@ -217,7 +216,13 @@ footer a:hover { color:#e60012; }
   h1 { font-size: 2rem !important; }
 }
 @media (max-width: 480px) {
-  .shots-grid { grid-template-columns: 1fr; }
   h1 { font-size:1.65rem !important; }
   .hero h1 { font-size:1.65rem; }
+}
+/* Two 230px tiles plus the gap and two page gutters. */
+@media (min-width: 520px) {
+  .shots-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width: 768px) {
+  .shots-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
