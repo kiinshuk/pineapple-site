@@ -45,3 +45,4 @@ without the other breaks brand consistency.
 Keep the website updates in sync with the Android project's releases. The download table
 records the SHA-256 and size of each published APK (mirrors the GitHub release assets).
 Update `download.html` when a new tag is cut.
+To check the [skip link](https://github.com/kiinshuk/pineapple-site/issues/15), press Tab on page load, then Enter. Focus should move past the navigation to the main landmark.
